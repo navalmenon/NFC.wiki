@@ -1,5 +1,6 @@
 # **Naval's First Python programme**
-### developed from REPL to list the words present a URL (non SSL/HTTP)
+### 
+### ### developed from REPL to list the words present a URL (non SSL/HTTP)
 
 >>> from urllib.request import urlopen
 >>> story = urlopen('http://sixty-north.com/c/t.txt')
